@@ -29,7 +29,7 @@ export default function RootLayout({
         <meta name="telegram-web-app-capable" content="yes" />
         <meta name="telegram-web-app-status-bar-style" content="default" />
         <meta name="theme-color" content="#3B82F6" />
-        <script src="https://telegram.org/js/telegram-web-app.js"></script>
+        <script src="https://telegram.org/js/telegram-web-app.js" async></script>
       </head>
       <body
         className={`${geist.variable} ${geistMono.variable} antialiased`}

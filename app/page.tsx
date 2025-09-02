@@ -1,10 +1,10 @@
 'use client';
 
 import { useState, useMemo, useEffect } from 'react';
-import { mockBets, Bet, SavedBet } from '@/data/mockBets';
+import { mockBets, SavedBet } from '@/data/mockBets';
 import PremiumBetCard from '@/components/PremiumBetCard';
 import PremiumBetFilter from '@/components/PremiumBetFilter';
-import { Trophy, TrendingUp, Star, Bookmark, BarChart2 } from 'lucide-react';
+import { Trophy, Star, Bookmark, BarChart2 } from 'lucide-react';
 
 // Paleta de cores premium
 const colors = {
@@ -76,7 +76,6 @@ export default function Home() {
     return { total, green, red, orange, black, winRate };
   }, []);
 
-  const animatedWinRate = useCountUp(parseFloat(stats.winRate));
   const animatedTotal = useCountUp(stats.total);
 
   const handleToggleSavedBet = (betToToggle: SavedBet) => {

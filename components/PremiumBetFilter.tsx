@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import { Trophy, Target, TrendingUp, TrendingDown, Clock } from 'lucide-react';
 
 // Paleta de cores premium
 const colors = {

@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { ChevronDown, Trophy, Target, Calendar, Clock, BarChart2, Lightbulb, CheckCircle, Bookmark, ArrowRight, TrendingUp, TrendingDown } from 'lucide-react';
+import Image from 'next/image';
+import { ChevronDown, Trophy, Calendar, Lightbulb, CheckCircle, Bookmark, ArrowRight } from 'lucide-react';
 import { Bet, SavedBet } from '@/data/mockBets';
 
 // Paleta de cores premium
@@ -317,9 +318,11 @@ const PremiumBetCard: React.FC<PremiumBetCardProps> = ({
             >
                 <div className="flex justify-between items-center">
                     <div className="text-center w-1/4 flex flex-col items-center gap-2">
-                        <img 
+                        <Image 
                             src={getTeamLogo(bet.homeName)} 
                             alt={`Logo ${bet.homeName}`} 
+                            width={48}
+                            height={48}
                             className="h-12 w-12 rounded-full" 
                         />
                         <p className="font-bold text-xs text-center" style={{ color: colors.light, lineHeight: '1.2' }}>
@@ -348,9 +351,11 @@ const PremiumBetCard: React.FC<PremiumBetCardProps> = ({
                     </div>
 
                     <div className="text-center w-1/4 flex flex-col items-center gap-2">
-                        <img 
+                        <Image 
                             src={getTeamLogo(bet.awayName)} 
                             alt={`Logo ${bet.awayName}`} 
+                            width={48}
+                            height={48}
                             className="h-12 w-12 rounded-full" 
                         />
                         <p className="font-bold text-xs text-center" style={{ color: colors.light, lineHeight: '1.2' }}>

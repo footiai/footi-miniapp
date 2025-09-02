@@ -1,4 +1,4 @@
-import { Bet, getResultColor, getResultText } from '@/data/mockBets';
+import { Bet, getResultText } from '@/data/mockBets';
 
 interface BetCardProps {
   bet: Bet;
